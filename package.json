@@ -1,0 +1,14 @@
+{
+  "name": "mysticfate-ai-worker",
+  "version": "1.0.0",
+  "description": "MysticFate AI analysis worker - runs on Railway for long-running AI calls",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0",
+    "express": "^4.18.2"
+  }
+}
